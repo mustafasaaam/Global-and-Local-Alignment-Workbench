@@ -1,0 +1,33 @@
+test_book_pair (tests.test_alignment.KnownAnswers.test_book_pair) ... ok
+test_empty_and_negative_local (tests.test_alignment.KnownAnswers.test_empty_and_negative_local) ... ok
+test_local_known_region (tests.test_alignment.KnownAnswers.test_local_known_region) ... ok
+test_matrix_display_boundary (tests.test_alignment.KnownAnswers.test_matrix_display_boundary) ... ok
+test_ties (tests.test_alignment.KnownAnswers.test_ties) ... ok
+test_tiny_hand_calculation (tests.test_alignment.KnownAnswers.test_tiny_hand_calculation) ... ok
+test_validation_and_n (tests.test_alignment.KnownAnswers.test_validation_and_n) ... ok
+test_all_short_pairs_all_schemes_both_modes (tests.test_exhaustive.ExhaustiveVerification.test_all_short_pairs_all_schemes_both_modes) ... Exhaustive verification: 31 strings, 961 ordered pairs, 3 schemes, 5766 DP/oracle score comparisons.
+ok
+test_cli_subcommands (tests.test_integration.DataAndSuccessCriteria.test_cli_subcommands) ... ok
+test_dataset_reproducibility (tests.test_integration.DataAndSuccessCriteria.test_dataset_reproducibility) ... ok
+test_fasta_validation (tests.test_integration.DataAndSuccessCriteria.test_fasta_validation) ... ok
+test_local_non_negative (tests.test_integration.DataAndSuccessCriteria.test_local_non_negative) ... Nonnegative local study scores: 21/21; disjoint one-base score=0
+ok
+test_partial_ranks_own_reference (tests.test_integration.DataAndSuccessCriteria.test_partial_ranks_own_reference) ... Global partial ranking (default): own=48, other=-3, unrelated=3
+Global partial ranking (strict_mismatch): own=48, other=-42, unrelated=-30
+Global partial ranking (strict_gap): own=-6, other=-57, unrelated=-54
+ok
+test_random_scores_lower_than_related (tests.test_integration.DataAndSuccessCriteria.test_random_scores_lower_than_related) ... Related vs random (default, global): 96 > 18
+Related vs random (default, local): 96 > 24
+Related vs random (strict_mismatch, global): 72 > -24
+Related vs random (strict_mismatch, local): 72 > 14
+Related vs random (strict_gap, global): 96 > -6
+Related vs random (strict_gap, local): 96 > 20
+ok
+test_reported_scores_equal_recomputed (tests.test_integration.DataAndSuccessCriteria.test_reported_scores_equal_recomputed) ... Traceback score checks: 42/42 study alignments.
+ok
+test_study_csv_and_parameter_effect (tests.test_integration.DataAndSuccessCriteria.test_study_csv_and_parameter_effect) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.277s
+
+OK
