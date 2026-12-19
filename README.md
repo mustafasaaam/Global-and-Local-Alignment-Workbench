@@ -1,6 +1,6 @@
 # Global and Local Alignment Workbench
 
-University **Introduction to Bioinformatics — Project 9**, Lab 7 alignment exercise.
+University **Introduction to Bioinformatics — Project 9**.
 
 A dependency-free Python 3.10+ workbench for pairwise DNA alignment. It implements
 Needleman–Wunsch (global) and Smith–Waterman (local) directly with dynamic
